@@ -1,0 +1,43 @@
+{
+  "name": "FITC.CLOUD",
+  "domain": "fitc.cloud",
+  "theme": "theme-cloud",
+  "theme_color": "#090f1e",
+  "description": "FITC.CLOUD is restaurant software from Fresh IT Cooperative: a restaurant management system, digital recipes, prep sheets, and online ordering and catering under your own brand.",
+  "fonts": "https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap",
+  "brand_html": "<img src=\"/assets/img/mark.png\" alt=\"\" width=\"46\" height=\"29\"><span>FITC<span class=\"dot\">.</span><span class=\"thin\">CLOUD</span></span>",
+  "nav": [
+    {"key": "rms", "href": "/rms.html", "label": "RMS"},
+    {"key": "recipes", "href": "/recipes.html", "label": "Recipes"},
+    {"key": "prep", "href": "/prep-sheets.html", "label": "Prep Sheets"},
+    {"key": "togo", "href": "/togo.html", "label": "Togo & Catering"},
+    {"key": "integrations", "href": "/integrations.html", "label": "Integrations"},
+    {"key": "signin", "href": "https://rms.fitc.cloud/", "label": "Sign in"}
+  ],
+  "cta": {"href": "/contact.html", "label": "Request a demo"},
+  "footer": {
+    "blurb": "Restaurant software built and supported by the development team at Fresh IT Cooperative.",
+    "legal": "Fresh IT Cooperative LLC. FITC.CLOUD is a product of Fresh IT Cooperative.",
+    "address": "Hoover, Alabama",
+    "columns": [
+      {"title": "Products", "links": [
+        {"href": "/rms.html", "label": "RMS"},
+        {"href": "/recipes.html", "label": "Digital Recipes"},
+        {"href": "/prep-sheets.html", "label": "Prep Sheets"},
+        {"href": "/togo.html", "label": "Togo & Catering"}
+      ]},
+      {"title": "Platform", "links": [
+        {"href": "/integrations.html", "label": "Integrations"},
+        {"href": "/security.html", "label": "Security and reliability"},
+        {"href": "https://rms.fitc.cloud/", "label": "Sign in to RMS"}
+      ]},
+      {"title": "Company", "links": [
+        {"href": "/company.html", "label": "About FITC"},
+        {"href": "https://freshitcooperative.com/", "label": "IT and support services"},
+        {"href": "/contact.html", "label": "Contact"},
+        {"href": "/privacy.html", "label": "Privacy"},
+        {"href": "/terms.html", "label": "Terms"}
+      ]}
+    ]
+  }
+}
